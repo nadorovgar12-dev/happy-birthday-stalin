@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎂 СЮРПРИЗ! Happy Birthday Comrade Stalin! 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ HAMMER & SICKLE CONFETTI CONTAINER ============ -->
+    <div id="confetti-container" aria-hidden="true"></div>
+
+    <!-- ============ FALLING MUSTACHES CONTAINER ============ -->
+    <div id="mustache-rain" aria-hidden="true"></div>
+
+    <!-- ============ MAIN WRAPPER ============ -->
+    <div id="main-wrapper">
+
+        <!-- ============ TOP SECRET STAMP ============ -->
+        <div id="top-secret-stamp" class="stamp-styles">
+            ★ TOP SECRET ★<br>
+            <small>ПОЛИТБЮРО APPROVED</small>
+        </div>
+
+        <!-- ============ HERO SECTION ============ -->
+        <header id="hero">
+            <div class="star-decoration">★</div>
+            <h1 id="main-headline">
+                <span class="line1">HAPPY BIRTHDAY</span>
+                <span class="line2">COMRADE STALIN!</span>
+            </h1>
+            <div class="star-decoration">★</div>
+            <p id="sub-headline">The Party Has Prepared a GLORIOUS Surprise!</p>
+            <div id="mustache-icon" class="mustache-large">🎩</div>
+        </header>
+
+        <!-- ============ COUNTDOWN / REVEAL SECTION ============ -->
+        <section id="reveal-section">
+            <div id="gift-box-container">
+                <div id="gift-box" class="gift-box-closed" title="Click to open your surprise, Comrade!">
+                    <div class="gift-lid"></div>
+                    <div class="gift-body">
+                        <span class="gift-ribbon">🎀</span>
+                        <span class="gift-label">FOR STALIN</span>
+                    </div>
+                    <div class="gift-sparkle">✨</div>
+                </div>
+                <p id="click-prompt">⬆ CLICK THE GIFT, COMRADE! ⬆</p>
+            </div>
+
+            <!-- Surprise explosion that appears after clicking -->
+            <div id="surprise-explosion" class="hidden">
+                <div class="explosion-burst">💥</div>
+                <h2 id="surprise-title">СЮРПРИЗ!!!</h2>
+                <div id="surprise-subtitle">The USSR has outdone itself!</div>
+            </div>
+        </section>
+
+        <!-- ============ GIFTS GALLERY ============ -->
+        <section id="gifts-gallery" class="hidden">
+            <h2 class="section-title">🎁 GLORIOUS BIRTHDAY GIFTS FROM THE MOTHERLAND 🎁</h2>
+            <div id="gifts-grid">
+                <!-- Gift 1 -->
+                <div class="gift-card" data-gift="1">
+                    <div class="gift-emoji">🧔‍♂️</div>
+                    <h3>Lifetime Supply of Mustache Wax</h3>
+                    <p>Imported from the finest Siberian bees. Your mustache will shine brighter than the Red Star!</p>
+                    <span class="gift-badge">PREMIUM</span>
+                </div>
+                <!-- Gift 2 -->
+                <div class="gift-card" data-gift="2">
+                    <div class="gift-emoji">🐻</div>
+                    <h3>A Personal Army of Dancing Bears</h3>
+                    <p>500 bears trained in classical ballet. They salute ONLY you, Comrade Stalin!</p>
+                    <span class="gift-badge">EXCLUSIVE</span>
+                </div>
+                <!-- Gift 3 -->
+                <div class="gift-card" data-gift="3">
+                    <div class="gift-emoji">🏝️</div>
+                    <h3>Gulag-Free Vacation Voucher</h3>
+                    <p>One (1) all-expenses-paid trip to a BLACK SEA resort. No labor camps. We promise.*</p>
+                    <span class="gift-badge">RARE</span>
+                </div>
+                <!-- Gift 4 -->
+                <div class="gift-card" data-gift="4">
+                    <div class="gift-emoji">👑</div>
+                    <h3>A Solid Gold Statue of… Yourself</h3>
+                    <p>30 meters tall. Placed in every town square. Because one statue is NEVER enough.</p>
+                    <span class="gift-badge">LEGENDARY</span>
+                </div>
+                <!-- Gift 5 -->
+                <div class="gift-card" data-gift="5">
+                    <div class="gift-emoji">🌽</div>
+                    <h3>Khrushchev's Corn Farm (Pre-emptive)</h3>
+                    <p>We confiscated it early. No corn will threaten your legacy. You're welcome.</p>
+                    <span class="gift-badge">STRATEGIC</span>
+                </div>
+                <!-- Gift 6 -->
+                <div class="gift-card" data-gift="6">
+                    <div class="gift-emoji">🎻</div>
+                    <h3>Shostakovich on Speed Dial</h3>
+                    <p>He will compose a symphony for your breakfast. Every. Single. Morning. Or else.</p>
+                    <span class="gift-badge">MUSICAL</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ BIRTHDAY CAKE SECTION ============ -->
+        <section id="cake-section" class="hidden">
+            <h2 class="section-title">🎂 THE PEOPLE'S CAKE 🎂</h2>
+            <div id="cake-container">
+                <div id="birthday-cake">
+                    <div class="cake-layer layer-3">★ CCCP ★</div>
+                    <div class="cake-layer layer-2">☭</div>
+                    <div class="cake-layer layer-1">STALIN</div>
+                    <div class="cake-plate"></div>
+                </div>
+                <div id="cake-candles">
+                    <span class="candle" style="--candle-delay: 0s;">🕯️</span>
+                    <span class="candle" style="--candle-delay: 0.2s;">🕯️</span>
+                    <span class="candle" style="--candle-delay: 0.4s;">🕯️</span>
+                    <span class="candle" style="--candle-delay: 0.6s;">🕯️</span>
+                    <span class="candle" style="--candle-delay: 0.8s;">🕯️</span>
+                </div>
+                <button id="blow-candles-btn">💨 BLOW OUT CANDLES 💨</button>
+                <p id="candles-status">78 candles lit! (We lost count after the purges…)</p>
+            </div>
+            <div id="cake-message" class="hidden">
+                <span id="cake-msg-text">🎉 THE PARTY HOPES YOU LIVE 100 MORE YEARS! 🎉</span>
+                <span id="cake-msg-small">(No, really. Please do.)</span>
+            </div>
+        </section>
+
+        <!-- ============ GUESTBOOK SECTION ============ -->
+        <section id="guestbook-section" class="hidden">
+            <h2 class="section-title">📖 GUESTBOOK OF COMRADES 📖</h2>
+            <div id="guestbook-entries">
+                <div class="guest-entry">
+                    <span class="guest-emoji">🐗</span>
+                    <strong>Comrade Khrushchev:</strong>
+                    <em>"I brought cornbread! …Why is everyone staring at me?"</em>
+                </div>
+                <div class="guest-entry">
+                    <span class="guest-emoji">🦊</span>
+                    <strong>Comrade Trotsky:</strong>
+                    <em>"Sending warm wishes from… well, you know. 🧊"</em>
+                </div>
+                <div class="guest-entry">
+                    <span class="guest-emoji">🐻‍❄️</span>
+                    <strong>General Zhukov:</strong>
+                    <em>"I brought a tank. It's parked outside. Happy birthday, Marshal!"</em>
+                </div>
+                <div class="guest-entry">
+                    <span class="guest-emoji">🦅</span>
+                    <strong>Franklin D. Roosevelt:</strong>
+                    <em>"Wish I could be there, Joe! Sending Liberty-shaped cookies. 🇺🇸"</em>
+                </div>
+                <div class="guest-entry">
+                    <span class="guest-emoji">🐂</span>
+                    <strong>Winston Churchill:</strong>
+                    <em>"I'd raise a glass, but I'm busy drawing iron curtains. Cheers!"</em>
+                </div>
+                <div class="guest-entry">
+                    <span class="guest-emoji">🐈</span>
+                    <strong>Chairman Mao:</strong>
+                    <em>"Happy birthday! I wrote you 10,000 poems. Reading is mandatory."</em>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ INTERACTIVE CONTROLS ============ -->
+        <section id="controls-section" class="hidden">
+            <button id="btn-more-confetti" class="control-btn">🎊 MORE CONFETTI! 🎊</button>
+            <button id="btn-mustache-storm" class="control-btn">🧔 MUSTACHE STORM! 🧔</button>
+            <button id="btn-red-alert" class="control-btn danger-btn">🚨 RED ALERT! 🚨</button>
+            <button id="btn-reset" class="control-btn reset-btn">🔄 RESET SURPRISE 🔄</button>
+        </section>
+
+        <!-- ============ FOOTER ============ -->
+        <footer id="site-footer">
+            <p>© 1878–Forever • The Glorious Soviet Birthday Committee • All Rights Reserved by the Party</p>
+            <p id="footer-disclaimer">* Gulag-free vacation voucher subject to political reliability review. Terms and conditions apply.</p>
+            <div id="footer-stars">★★★★★</div>
+        </footer>
+
+        <!-- ============ TOAST / NOTIFICATION CONTAINER ============ -->
+        <div id="toast-container" aria-live="polite"></div>
+
+        <!-- ============ BACKGROUND MUSIC TOGGLE (VISUAL ONLY, NO REAL AUDIO) ============ -->
+        <div id="music-note-fallback">🎵</div>
+
+    </div>
+    <!-- END MAIN WRAPPER -->
+
+    <!-- ============ HIDDEN EASTER EGG ELEMENT ============ -->
+    <div id="easter-egg-kitty" class="hidden-easter-egg">
+        🐱 <span>Meow? (You found the Politburo cat!)</span>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
